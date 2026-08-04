@@ -1,6 +1,9 @@
 # 💫 About Me:
-🔭 I’m currently working on  <br>- Building small full-stack projects (React + Supabase)  <br>- Mini projects to improve my frontend skills  <br><br>👯 I’m looking to collaborate on  <br>- Beginner-friendly web development projects  <br>- Hackathons and open-source projects  <br><br>🤝 I’m looking for help with  <br>- Backend development (Supabase, APIs, databases)  <br>- Project architecture & best practices  <br><br>🌱 I’m currently learning   <br>- Supabase (PostgreSQL, Auth, Storage)  <br>- Full-stack development fundamentals  <br><br>💬 Ask me about  <br>- Frontend development  <br>- Hackathon project ideas  <br>- Learning web development as a beginner  <br><br>⚡ Fun fact  <br>- I learn best by building real projects and fixing my own bugs 😄
-
+- 🔭 Building full-stack projects with **React + Supabase**
+- 🌱 Learning **Full-Stack Development & PostgreSQL**
+- 👯 Open to **Hackathons & Open Source**
+- 💬 Ask me about **Web Development**
+- ⚡ Learning by building, one bug at a time 🚀
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_angelmaria3_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/angel-maria-sunil-b72b0532a) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://pin.it/5bYczf4D6) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:angelmariasunil@gmail.com) 
