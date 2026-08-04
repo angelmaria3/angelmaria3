@@ -30,7 +30,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=angelmaria3&theme=github_dark" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=angelmaria3&theme=github_dark" />
 </p>
----
-[![](https://visitcount.itsvg.in/api?id=angelmaria3&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://visitcount.itsvg.in/api?id=angelmaria3&icon=5&color=6" />
+</p>
